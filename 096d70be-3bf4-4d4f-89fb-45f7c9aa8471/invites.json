@@ -1,0 +1,35 @@
+{
+  "usuarios": {
+    "1459272205576835245": {
+      "convites": 3,
+      "convidados": [
+        "manual_1778284888749_0_fclfco",
+        "manual_1778284888749_1_hkmke",
+        "manual_1778284888749_2_eo9i5"
+      ],
+      "alertaRecebido": false,
+      "recompensaRecebida": false,
+      "createdAt": 1778284888749
+    }
+  },
+  "convitesRegistrados": {
+    "manual_1778284888749_0_fclfco_1459272205576835245": {
+      "convidadoId": "manual_1778284888749_0_fclfco",
+      "convidadorId": "1459272205576835245",
+      "data": 1778284888749,
+      "manual": true
+    },
+    "manual_1778284888749_1_hkmke_1459272205576835245": {
+      "convidadoId": "manual_1778284888749_1_hkmke",
+      "convidadorId": "1459272205576835245",
+      "data": 1778284888749,
+      "manual": true
+    },
+    "manual_1778284888749_2_eo9i5_1459272205576835245": {
+      "convidadoId": "manual_1778284888749_2_eo9i5",
+      "convidadorId": "1459272205576835245",
+      "data": 1778284888749,
+      "manual": true
+    }
+  }
+}
